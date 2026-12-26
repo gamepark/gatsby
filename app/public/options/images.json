@@ -1,0 +1,12 @@
+{
+  "identities.1": {
+    "src": "/options/dorothy.webp",
+    "width": 460,
+    "height": 460
+  },
+  "identities.2": {
+    "src": "/options/james.webp",
+    "width": 460,
+    "height": 460
+  }
+}
